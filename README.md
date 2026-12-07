@@ -2,24 +2,26 @@
 
 **Demo agents guess, echo secrets, overbook queues, and pass fake benchmarks. Production agents carry proofs.**
 
-Applied AI systems architect building multi-tenant agent systems for revenue and operations teams, then extracting the core safety, memory, prospect-intelligence, evaluation, and governance engines into standalone open-source libraries. Before software engineering I spent twelve years running enterprise go-to-market systems (Marketo, Salesforce, HubSpot, reverse ETL), which trained one habit into everything below: an agent's output only counts when an operator or a CI gate can verify it mechanically.
+Explore the [interactive portfolio](https://marklernrebar.github.io) or connect on [LinkedIn](https://www.linkedin.com/in/markzlerner).
 
-Every repository here is MIT-licensed, verified offline with zero API keys, and built to eliminate a specific production failure mode. Across all **50 standalone repositories**, **7,920 automated tests** (plus 209 subtests and 2,200 verified invariant states) enforce these invariants in Python, TypeScript, Cloudflare Workers, PostgreSQL RLS, Neo4j, Django, React, and MCP Apps.
+I build multi-tenant AI agent systems for revenue and operations teams. This account holds **6 flagship systems and 44 focused building-block libraries** extracted from multi-tenant production agent systems built and operated over the last several years, sanitized and packaged so any engineer can verify every invariant offline in under 30 seconds.
+
+Before software engineering, I spent twelve years operating enterprise go-to-market systems (Marketo, Salesforce, HubSpot, and reverse ETL). That work left one rule across every repository here. An agent output only counts when an operator or a CI gate can verify it mechanically.
+
+Every repository is MIT-licensed, runs offline with zero API keys, and eliminates a specific production failure mode. Across all **50 standalone repositories**, **7,920 automated tests** (plus 209 subtests and 2,200 verified invariant states) enforce these invariants in Python, TypeScript, Cloudflare Workers, PostgreSQL RLS, Neo4j, Django, React, and MCP Apps.
 
 ---
 
-## Start here: eight flagship systems
+## Start here with six flagship systems
 
 | System | Layer | What breaks in production | What it guarantees mechanically |
 | --- | --- | --- | --- |
-| [prospect-engine](https://github.com/MarkLernReBar/prospect-engine) | Agent prospect research | Scattered research prompts clash on syntax, lock into one crawler or data broker, burn credits on catch-alls, and fabricate contacts. | Go-to prospect research, list building, and enrichment plugin for Claude, Claude Code, Codex, Cursor, Antigravity, OpenCode, and Hermes: 5 swappable provider ports (`providers.yaml`), 8 skills, 10 MCP tools, one-command multi-host installer (`56` tests). |
+| [prospect-engine](https://github.com/MarkLernReBar/prospect-engine) | Agent prospect research | Scattered research prompts clash on syntax, lock into one crawler or data broker, burn credits on catch-alls, and fabricate contacts. | Provider-agnostic prospect research, list building, and enrichment plugin for Claude, Claude Code, Codex, Cursor, Antigravity, OpenCode, and Hermes with 5 swappable provider ports (`providers.yaml`), 8 skills, 10 MCP tools, and a one-command multi-host installer (`56` tests). |
 | [antigravity-plugin-hillclimb](https://github.com/MarkLernReBar/antigravity-plugin-hillclimb) | Autonomous optimization | Coding agents hack loose evals, overfit dev sets, and self-report "done". | Locked SHA-256 evaluators, 3-split dev/val/holdout (`0700` vault), Thresholdout, CoW parallel race lanes, 3D Pareto, MAP-Elites, `flow-ux` visual climbs, and 2,200 verified invariant states (`30` suites). |
-| [phactory](https://github.com/MarkLernReBar/phactory) | Coding-agent governance | `CODEOWNERS` pings reviewers without enforcing cross-module contracts, merge-queue safety, or delivery proofs. | Compiles repository architecture into ownership rules, HTML history simulation, SHA-256 review packets, exact-head merge-queue CI reuse, two-phase intent journaling, and cross-PR behavioral-claim conflict guards (`242` tests). |
+| [phactory](https://github.com/MarkLernReBar/phactory) | Coding-agent governance | `CODEOWNERS` pings reviewers without enforcing cross-module contracts, merge-queue safety, or delivery proofs. | Compiles repository architecture into ownership rules, HTML history simulation, SHA-256 review packets, exact-head merge-queue CI reuse, two-phase intent journaling, and cross-PR behavioral-claim conflict guards (`242` tests, `123` subtests). |
 | [outbound-claim-guard](https://github.com/MarkLernReBar/outbound-claim-guard) | Outbound AI safety | AI copywriters leak prompt markup or hallucinate metrics into auto-approved emails. | Zero-LLM fail-closed prompt-leak and span-based numeric claim-grounding firewall (`copy_numbers - grounded_numbers`), closed-class noun lookaheads, and SQLite append-only SHA-256 receipts (`109` tests). |
-| [crm-effect-dag](https://github.com/MarkLernReBar/crm-effect-dag) | Multi-object CRM writes | Multi-step CRM writes leave orphans, crash on missing custom columns, or drift after human approval. | Compiles SHA-256 field-mapping DAGs with late-bound parent IDs, hash-bound approval, renewable execution leases, schema-tolerant batching, 5% quota breaker, and zero-PII readback receipts (`60` tests). |
 | [proactive-agent-loop](https://github.com/MarkLernReBar/proactive-agent-loop) | Proactive agent memory | Reactive agents forget goals between turns, spam users, or rot after base-model upgrades. | Persistent DM goals with `[quiet]` attention budgets, hourly read-only heartbeats, nightly quiet dreaming, 2-hop procedural guidance graphs, `T4`-isolated learning proposals, and post-model-swap skill ablation linting (`54` tests). |
 | [binah](https://github.com/MarkLernReBar/binah) | Governed org memory | Vector RAG lets agents write unreviewed claims, bypass tenant ACLs, and decay over time. | Full-stack Django + React + PostgreSQL `NOBYPASSRLS` workspace with source-quoted proposals, read receipts, active pairwise preference Trainer, and nightly consolidation (`1,308` CI-executed tests). |
-| [mcp-grant-proxy](https://github.com/MarkLernReBar/mcp-grant-proxy) | Zero-secret MCP security | Raw API keys in agent configs leak on the first prompt-injected page and parallel agents blow daily vendor caps. | Zero secrets inside the agent process, `0600` vault, single-use HMAC-SHA256 tool grants, atomic 3D pre-flight cost/call/quantity reservation ledger, byte budgets, and redacted capsules (`133` tests). |
 
 ---
 
@@ -126,5 +128,6 @@ flowchart TB
 
 ## Contact
 
+- [Interactive portfolio](https://marklernrebar.github.io)
 - [LinkedIn](https://www.linkedin.com/in/markzlerner)
 - All 50 repositories are MIT-licensed under [MarkLernReBar](https://github.com/MarkLernReBar)
